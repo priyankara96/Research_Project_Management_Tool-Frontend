@@ -4,8 +4,8 @@
   "description": "Web Application | 3rd year 1st semester Project | SLIIT",
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel src/index.html",
-    "build": "parcel build src/index.html"
+    "start": "node init && parcel src/index.html",
+    "build": "node init && parcel build src/index.html"
   },
   "repository": {
     "type": "git",
@@ -32,7 +32,7 @@
     "react-bootstrap": "^2.4.0",
     "react-dom": "^18.1.0",
     "react-icons": "^4.3.1",
-    "react-player": "^2.10.1",
+    "react-player": "^2.13.0",
     "react-router-dom": "^5.2.0",
     "sweetalert": "^2.1.2",
     "sweetalert2": "^11.4.15",
