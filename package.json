@@ -4,8 +4,8 @@
   "description": "Web Application | 3rd year 1st semester Project | SLIIT",
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel src/index.html",
-    "build": "parcel build src/index.html"
+    "start": "node init && parcel src/index.html",
+    "build": "node init && parcel build src/index.html"
   },
   "repository": {
     "type": "git",
@@ -29,7 +29,7 @@
     "jspdf-autotable": "^3.5.24",
     "jwt-decode": "^3.1.2",
     "react": "^18.1.0",
-    "react-bootstrap": "^2.4.0",
+    "react-bootstrap": "^2.9.0",
     "react-dom": "^18.1.0",
     "react-icons": "^4.3.1",
     "react-player": "^2.10.1",
