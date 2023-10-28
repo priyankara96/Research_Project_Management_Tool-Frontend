@@ -4,8 +4,8 @@
   "description": "Web Application | 3rd year 1st semester Project | SLIIT",
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel src/index.html",
-    "build": "parcel build src/index.html"
+    "start": "node init && parcel src/index.html",
+    "build": "node init && parcel build src/index.html"
   },
   "repository": {
     "type": "git",
@@ -21,7 +21,7 @@
   "dependencies": {
     "@ant-design/icons": "^4.7.0",
     "antd": "^4.20.6",
-    "axios": "^0.27.2",
+    "axios": "^1.6.0",
     "bootstrap": "^5.1.3",
     "emailjs-com": "^3.2.0",
     "firebase": "^9.8.1",
